@@ -1,0 +1,6 @@
+{
+  "name": "Chat Lavis AI",
+  "description": "A professional chatbot for Lavis Brothers Coating, providing information on industrial paint solutions, answering technical questions, and assisting customers. The bot can use Google Search for additional information.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
